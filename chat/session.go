@@ -19,6 +19,7 @@ func StartSession(name string, port string, node *Node) {
 
 		if strings.EqualFold(line, QuitCommand) {
 			fmt.Println("saindo do chat...")
+			node.Shutdown()
 			os.Exit(0)
 		}
 
